@@ -6,12 +6,12 @@
         "month_year": "2026-11",
         "month_label": "November 2026",
         "pin_hash": "e7d2bb55fcab5255297b05f1eb93613a7467000850b3159dd073a581523ba1db",
-        "present": "6.5",
+        "present": "10",
         "hl": "0",
-        "wo": "3",
-        "absent": "10.5",
+        "wo": "5",
+        "absent": "15",
         "leave": "0",
-        "paiddays": "9.5",
+        "paiddays": "15",
         "records": [
             {
                 "date": "2026-11-01",
@@ -112,6 +112,56 @@
                 "date": "2026-11-20",
                 "time": "Arr: --:--  |  Dept: --:--",
                 "status": "A"
+            },
+            {
+                "date": "2026-11-21",
+                "time": "Arr: 14:27  |  Dept: --:--",
+                "status": "P/2"
+            },
+            {
+                "date": "2026-11-22",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "A"
+            },
+            {
+                "date": "2026-11-23",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "WO"
+            },
+            {
+                "date": "2026-11-24",
+                "time": "Arr: 12:53  |  Dept: --:--",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-25",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "A"
+            },
+            {
+                "date": "2026-11-26",
+                "time": "Arr: 14:02  |  Dept: --:--",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-27",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "A"
+            },
+            {
+                "date": "2026-11-28",
+                "time": "Arr: 14:22  |  Dept: --:--",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-29",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "A"
+            },
+            {
+                "date": "2026-11-30",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "WO"
             }
         ]
     },
@@ -122,12 +172,12 @@
         "month_year": "2026-11",
         "month_label": "November 2026",
         "pin_hash": "e200b617587d508b76d75cf78da44bcf9588d912441aa9e9ced6d27f38a91c1b",
-        "present": "14",
+        "present": "21.5",
         "hl": "0",
-        "wo": "3",
-        "absent": "3",
+        "wo": "5",
+        "absent": "3.5",
         "leave": "0",
-        "paiddays": "17",
+        "paiddays": "26.5",
         "records": [
             {
                 "date": "2026-11-01",
@@ -226,8 +276,58 @@
             },
             {
                 "date": "2026-11-20",
-                "time": "Arr: 11:58  |  Dept: --:--",
+                "time": "Arr: 11:58  |  Dept: 20:34",
                 "status": "P"
+            },
+            {
+                "date": "2026-11-21",
+                "time": "Arr: 12:18  |  Dept: 21:02",
+                "status": "P/2"
+            },
+            {
+                "date": "2026-11-22",
+                "time": "Arr: 11:53  |  Dept: 20:28",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-23",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "WO"
+            },
+            {
+                "date": "2026-11-24",
+                "time": "Arr: 12:01  |  Dept: --:--",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-25",
+                "time": "Arr: 12:00  |  Dept: --:--",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-26",
+                "time": "Arr: 21:37  |  Dept: --:--",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-27",
+                "time": "Arr: 21:01  |  Dept: --:--",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-28",
+                "time": "Arr: 12:04  |  Dept: 21:35",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-29",
+                "time": "Arr: 13:19  |  Dept: --:--",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-30",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "WO"
             }
         ]
     },
@@ -238,12 +338,12 @@
         "month_year": "2026-11",
         "month_label": "November 2026",
         "pin_hash": "802a81cad66c2a85f825e14200a72870e8e1fcf355a1958ac802d20b8fc227dd",
-        "present": "14.5",
+        "present": "22.5",
         "hl": "0",
-        "wo": "3",
+        "wo": "5",
         "absent": "2.5",
         "leave": "0",
-        "paiddays": "17.5",
+        "paiddays": "27.5",
         "records": [
             {
                 "date": "2026-11-01",
@@ -344,6 +444,56 @@
                 "date": "2026-11-20",
                 "time": "Arr: 12:01  |  Dept: --:--",
                 "status": "P/2"
+            },
+            {
+                "date": "2026-11-21",
+                "time": "Arr: 11:54  |  Dept: 21:02",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-22",
+                "time": "Arr: 11:52  |  Dept: 20:29",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-23",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "WO"
+            },
+            {
+                "date": "2026-11-24",
+                "time": "Arr: 11:56  |  Dept: 20:44",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-25",
+                "time": "Arr: 11:58  |  Dept: --:--",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-26",
+                "time": "Arr: 12:02  |  Dept: 21:22",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-27",
+                "time": "Arr: 11:56  |  Dept: 21:00",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-28",
+                "time": "Arr: 11:49  |  Dept: 21:19",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-29",
+                "time": "Arr: 11:50  |  Dept: 20:44",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-30",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "WO"
             }
         ]
     },
@@ -354,12 +504,12 @@
         "month_year": "2026-11",
         "month_label": "November 2026",
         "pin_hash": "bc9c98644b6808dab002de3e2da6bf2f4bec1d1ff5712eca9e528a42861cb1b4",
-        "present": "13",
+        "present": "18.5",
         "hl": "0",
-        "wo": "3",
-        "absent": "4",
+        "wo": "5",
+        "absent": "6.5",
         "leave": "0",
-        "paiddays": "16",
+        "paiddays": "23.5",
         "records": [
             {
                 "date": "2026-11-01",
@@ -460,6 +610,56 @@
                 "date": "2026-11-20",
                 "time": "Arr: 11:40  |  Dept: --:--",
                 "status": "P"
+            },
+            {
+                "date": "2026-11-21",
+                "time": "Arr: 11:54  |  Dept: 21:02",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-22",
+                "time": "Arr: 11:44  |  Dept: 20:30",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-23",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "WO"
+            },
+            {
+                "date": "2026-11-24",
+                "time": "Arr: 11:57  |  Dept: 20:44",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-25",
+                "time": "Arr: 11:50  |  Dept: 20:36",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-26",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "A"
+            },
+            {
+                "date": "2026-11-27",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "A"
+            },
+            {
+                "date": "2026-11-28",
+                "time": "Arr: 12:09  |  Dept: 21:29",
+                "status": "P/2"
+            },
+            {
+                "date": "2026-11-29",
+                "time": "Arr: 12:18  |  Dept: 20:46",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-30",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "WO"
             }
         ]
     },
@@ -470,12 +670,12 @@
         "month_year": "2026-11",
         "month_label": "November 2026",
         "pin_hash": "8648e75c72ef37fe30d2869a8557750e2665253fc227c1f935896f52c7c53103",
-        "present": "12.5",
+        "present": "19.5",
         "hl": "0",
-        "wo": "3",
-        "absent": "4.5",
+        "wo": "5",
+        "absent": "5.5",
         "leave": "0",
-        "paiddays": "15.5",
+        "paiddays": "24.5",
         "records": [
             {
                 "date": "2026-11-01",
@@ -576,6 +776,56 @@
                 "date": "2026-11-20",
                 "time": "Arr: 11:28  |  Dept: --:--",
                 "status": "P"
+            },
+            {
+                "date": "2026-11-21",
+                "time": "Arr: 11:53  |  Dept: 15:09",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-22",
+                "time": "Arr: 11:27  |  Dept: 20:03",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-23",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "WO"
+            },
+            {
+                "date": "2026-11-24",
+                "time": "Arr: 11:56  |  Dept: 20:03",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-25",
+                "time": "Arr: 11:50  |  Dept: 19:55",
+                "status": "P/2"
+            },
+            {
+                "date": "2026-11-26",
+                "time": "Arr: 11:45  |  Dept: 20:34",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-27",
+                "time": "Arr: 11:54  |  Dept: --:--",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-28",
+                "time": "Arr: 11:46  |  Dept: --:--",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-29",
+                "time": "Arr: 11:44  |  Dept: 20:11",
+                "status": "P/2"
+            },
+            {
+                "date": "2026-11-30",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "WO"
             }
         ]
     },
@@ -586,12 +836,12 @@
         "month_year": "2026-11",
         "month_label": "November 2026",
         "pin_hash": "e7675d91cf7fe9becc9bc70394f226d8379ccb10a1195339aa10aea09505974b",
-        "present": "14",
+        "present": "22",
         "hl": "0",
-        "wo": "3",
+        "wo": "5",
         "absent": "3",
         "leave": "0",
-        "paiddays": "17",
+        "paiddays": "27",
         "records": [
             {
                 "date": "2026-11-01",
@@ -690,8 +940,58 @@
             },
             {
                 "date": "2026-11-20",
-                "time": "Arr: 11:45  |  Dept: --:--",
+                "time": "Arr: 11:45  |  Dept: 20:25",
                 "status": "P"
+            },
+            {
+                "date": "2026-11-21",
+                "time": "Arr: 11:53  |  Dept: 21:01",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-22",
+                "time": "Arr: 11:41  |  Dept: 20:45",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-23",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "WO"
+            },
+            {
+                "date": "2026-11-24",
+                "time": "Arr: 11:55  |  Dept: 20:44",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-25",
+                "time": "Arr: 11:50  |  Dept: 20:36",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-26",
+                "time": "Arr: 11:52  |  Dept: 21:35",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-27",
+                "time": "Arr: 11:57  |  Dept: 20:54",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-28",
+                "time": "Arr: 11:53  |  Dept: 21:19",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-29",
+                "time": "Arr: 12:05  |  Dept: 20:45",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-30",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "WO"
             }
         ]
     },
@@ -702,12 +1002,12 @@
         "month_year": "2026-11",
         "month_label": "November 2026",
         "pin_hash": "84e27be989e0e385db25e3a4d3cefae60e2cfd76138e074ab5a1fe845c69e146",
-        "present": "16",
+        "present": "23.5",
         "hl": "0",
-        "wo": "3",
-        "absent": "1",
+        "wo": "5",
+        "absent": "1.5",
         "leave": "0",
-        "paiddays": "19",
+        "paiddays": "28.5",
         "records": [
             {
                 "date": "2026-11-01",
@@ -806,8 +1106,58 @@
             },
             {
                 "date": "2026-11-20",
-                "time": "Arr: 11:57  |  Dept: --:--",
+                "time": "Arr: 11:57  |  Dept: 20:33",
                 "status": "P"
+            },
+            {
+                "date": "2026-11-21",
+                "time": "Arr: 11:57  |  Dept: 21:02",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-22",
+                "time": "Arr: 12:08  |  Dept: 20:46",
+                "status": "P/2"
+            },
+            {
+                "date": "2026-11-23",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "WO"
+            },
+            {
+                "date": "2026-11-24",
+                "time": "Arr: 11:55  |  Dept: 20:44",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-25",
+                "time": "Arr: 11:56  |  Dept: 20:40",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-26",
+                "time": "Arr: 11:58  |  Dept: 21:37",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-27",
+                "time": "Arr: 17:54  |  Dept: 21:00",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-28",
+                "time": "Arr: 12:17  |  Dept: 21:35",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-29",
+                "time": "Arr: 12:20  |  Dept: 20:44",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-30",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "WO"
             }
         ]
     },
@@ -818,12 +1168,12 @@
         "month_year": "2026-11",
         "month_label": "November 2026",
         "pin_hash": "05b5ceb0b923dc57516f3460b854ffcf3a98b7e19545a1946d345ffa77d4544c",
-        "present": "14",
+        "present": "21",
         "hl": "0",
-        "wo": "3",
-        "absent": "3",
+        "wo": "5",
+        "absent": "4",
         "leave": "0",
-        "paiddays": "17",
+        "paiddays": "26",
         "records": [
             {
                 "date": "2026-11-01",
@@ -922,8 +1272,58 @@
             },
             {
                 "date": "2026-11-20",
-                "time": "Arr: 11:48  |  Dept: --:--",
+                "time": "Arr: 11:48  |  Dept: 20:26",
                 "status": "P-LT"
+            },
+            {
+                "date": "2026-11-21",
+                "time": "Arr: 12:08  |  Dept: 20:34",
+                "status": "P/2"
+            },
+            {
+                "date": "2026-11-22",
+                "time": "Arr: 11:44  |  Dept: 20:15",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-23",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "WO"
+            },
+            {
+                "date": "2026-11-24",
+                "time": "Arr: 11:57  |  Dept: 20:33",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-25",
+                "time": "Arr: 11:51  |  Dept: 20:28",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-26",
+                "time": "Arr: 11:45  |  Dept: --:--",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-27",
+                "time": "Arr: 13:42  |  Dept: 20:42",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-28",
+                "time": "Arr: 11:51  |  Dept: 20:32",
+                "status": "P/2"
+            },
+            {
+                "date": "2026-11-29",
+                "time": "Arr: 11:53  |  Dept: 19:14",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-30",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "WO"
             }
         ]
     },
@@ -934,12 +1334,12 @@
         "month_year": "2026-11",
         "month_label": "November 2026",
         "pin_hash": "2296da6bee0ef1f744081eb54e16a25854a9442215e318655370b161720011ec",
-        "present": "16",
+        "present": "23",
         "hl": "0",
-        "wo": "3",
-        "absent": "1",
+        "wo": "5",
+        "absent": "2",
         "leave": "0",
-        "paiddays": "19",
+        "paiddays": "28",
         "records": [
             {
                 "date": "2026-11-01",
@@ -1038,8 +1438,58 @@
             },
             {
                 "date": "2026-11-20",
-                "time": "Arr: 11:24  |  Dept: --:--",
+                "time": "Arr: 11:24  |  Dept: 19:56",
                 "status": "P"
+            },
+            {
+                "date": "2026-11-21",
+                "time": "Arr: 11:53  |  Dept: 20:11",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-22",
+                "time": "Arr: 11:26  |  Dept: 20:04",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-23",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "WO"
+            },
+            {
+                "date": "2026-11-24",
+                "time": "Arr: 11:55  |  Dept: 20:07",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-25",
+                "time": "Arr: 11:50  |  Dept: 19:59",
+                "status": "P/2"
+            },
+            {
+                "date": "2026-11-26",
+                "time": "Arr: 11:45  |  Dept: 19:58",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-27",
+                "time": "Arr: 11:53  |  Dept: 19:58",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-28",
+                "time": "Arr: 11:46  |  Dept: 20:00",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-29",
+                "time": "Arr: 11:44  |  Dept: 20:13",
+                "status": "P/2"
+            },
+            {
+                "date": "2026-11-30",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "WO"
             }
         ]
     },
@@ -1050,12 +1500,12 @@
         "month_year": "2026-11",
         "month_label": "November 2026",
         "pin_hash": "a03f5538edf9a62c32d735e10db4a11cc6bf0a9873e643428acfc7a64cae64a1",
-        "present": "14.5",
+        "present": "22",
         "hl": "0",
-        "wo": "3",
-        "absent": "2.5",
+        "wo": "5",
+        "absent": "3",
         "leave": "0",
-        "paiddays": "17.5",
+        "paiddays": "27",
         "records": [
             {
                 "date": "2026-11-01",
@@ -1154,8 +1604,58 @@
             },
             {
                 "date": "2026-11-20",
-                "time": "Arr: 11:36  |  Dept: --:--",
+                "time": "Arr: 11:36  |  Dept: 20:25",
                 "status": "P"
+            },
+            {
+                "date": "2026-11-21",
+                "time": "Arr: 11:54  |  Dept: 20:38",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-22",
+                "time": "Arr: 11:33  |  Dept: --:--",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-23",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "WO"
+            },
+            {
+                "date": "2026-11-24",
+                "time": "Arr: 11:56  |  Dept: --:--",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-25",
+                "time": "Arr: 11:53  |  Dept: 20:27",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-26",
+                "time": "Arr: 11:52  |  Dept: 20:54",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-27",
+                "time": "Arr: 11:53  |  Dept: 20:39",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-28",
+                "time": "Arr: 11:47  |  Dept: --:--",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-29",
+                "time": "Arr: 12:33  |  Dept: 20:38",
+                "status": "P/2"
+            },
+            {
+                "date": "2026-11-30",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "WO"
             }
         ]
     },
@@ -1166,12 +1666,12 @@
         "month_year": "2026-11",
         "month_label": "November 2026",
         "pin_hash": "5d97d797491c15731ef9070279a9058a08a19a0333a449cf126070fbb000d643",
-        "present": "15.5",
+        "present": "23",
         "hl": "0",
-        "wo": "3",
-        "absent": "1.5",
+        "wo": "5",
+        "absent": "2",
         "leave": "0",
-        "paiddays": "18.5",
+        "paiddays": "28",
         "records": [
             {
                 "date": "2026-11-01",
@@ -1270,8 +1770,58 @@
             },
             {
                 "date": "2026-11-20",
-                "time": "Arr: 11:36  |  Dept: --:--",
+                "time": "Arr: 11:36  |  Dept: 20:26",
                 "status": "P"
+            },
+            {
+                "date": "2026-11-21",
+                "time": "Arr: 11:54  |  Dept: 20:30",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-22",
+                "time": "Arr: 11:26  |  Dept: 20:29",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-23",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "WO"
+            },
+            {
+                "date": "2026-11-24",
+                "time": "Arr: 11:55  |  Dept: 20:30",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-25",
+                "time": "Arr: 11:50  |  Dept: 20:27",
+                "status": "P/2"
+            },
+            {
+                "date": "2026-11-26",
+                "time": "Arr: 11:45  |  Dept: 20:41",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-27",
+                "time": "Arr: 11:54  |  Dept: 20:32",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-28",
+                "time": "Arr: 11:46  |  Dept: 20:30",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-29",
+                "time": "Arr: 11:44  |  Dept: 20:30",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-30",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "WO"
             }
         ]
     },
@@ -1282,12 +1832,12 @@
         "month_year": "2026-11",
         "month_label": "November 2026",
         "pin_hash": "d0eee7448cf5bc6cc4adca44526eb900b9bcd7539c39df527037d4f7e41b164a",
-        "present": "15.5",
+        "present": "22.5",
         "hl": "0",
-        "wo": "3",
-        "absent": "1.5",
+        "wo": "5",
+        "absent": "2.5",
         "leave": "0",
-        "paiddays": "18.5",
+        "paiddays": "27.5",
         "records": [
             {
                 "date": "2026-11-01",
@@ -1386,8 +1936,58 @@
             },
             {
                 "date": "2026-11-20",
-                "time": "Arr: 11:45  |  Dept: --:--",
+                "time": "Arr: 11:45  |  Dept: 20:30",
                 "status": "P"
+            },
+            {
+                "date": "2026-11-21",
+                "time": "Arr: 11:55  |  Dept: 21:03",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-22",
+                "time": "Arr: 12:06  |  Dept: 20:46",
+                "status": "P/2"
+            },
+            {
+                "date": "2026-11-23",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "WO"
+            },
+            {
+                "date": "2026-11-24",
+                "time": "Arr: 12:15  |  Dept: 20:45",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-25",
+                "time": "Arr: 11:58  |  Dept: 20:36",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-26",
+                "time": "Arr: 12:02  |  Dept: 21:37",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-27",
+                "time": "Arr: 12:04  |  Dept: 20:55",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-28",
+                "time": "Arr: 11:50  |  Dept: 21:33",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-29",
+                "time": "Arr: 12:16  |  Dept: 20:44",
+                "status": "P/2"
+            },
+            {
+                "date": "2026-11-30",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "WO"
             }
         ]
     },
@@ -1400,10 +2000,10 @@
         "pin_hash": "9b25dd25c80d867f81c719a450ba1c6c68c63abab083da7bba666221e955f9b4",
         "present": "11.5",
         "hl": "0",
-        "wo": "3",
-        "absent": "5.5",
+        "wo": "5",
+        "absent": "13.5",
         "leave": "0",
-        "paiddays": "14.5",
+        "paiddays": "16.5",
         "records": [
             {
                 "date": "2026-11-01",
@@ -1504,6 +2104,56 @@
                 "date": "2026-11-20",
                 "time": "Arr: --:--  |  Dept: --:--",
                 "status": "A"
+            },
+            {
+                "date": "2026-11-21",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "A"
+            },
+            {
+                "date": "2026-11-22",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "A"
+            },
+            {
+                "date": "2026-11-23",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "WO"
+            },
+            {
+                "date": "2026-11-24",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "A"
+            },
+            {
+                "date": "2026-11-25",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "A"
+            },
+            {
+                "date": "2026-11-26",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "A"
+            },
+            {
+                "date": "2026-11-27",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "A"
+            },
+            {
+                "date": "2026-11-28",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "A"
+            },
+            {
+                "date": "2026-11-29",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "A"
+            },
+            {
+                "date": "2026-11-30",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "WO"
             }
         ]
     },
@@ -1516,10 +2166,10 @@
         "pin_hash": "14c92b0c99c9c3f84299ce44436bd4ecdbe8fd5cc4b76925d42c89409f45c561",
         "present": "7",
         "hl": "0",
-        "wo": "3",
-        "absent": "10",
+        "wo": "5",
+        "absent": "18",
         "leave": "0",
-        "paiddays": "10",
+        "paiddays": "12",
         "records": [
             {
                 "date": "2026-11-01",
@@ -1620,6 +2270,56 @@
                 "date": "2026-11-20",
                 "time": "Arr: --:--  |  Dept: --:--",
                 "status": "A"
+            },
+            {
+                "date": "2026-11-21",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "A"
+            },
+            {
+                "date": "2026-11-22",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "A"
+            },
+            {
+                "date": "2026-11-23",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "WO"
+            },
+            {
+                "date": "2026-11-24",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "A"
+            },
+            {
+                "date": "2026-11-25",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "A"
+            },
+            {
+                "date": "2026-11-26",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "A"
+            },
+            {
+                "date": "2026-11-27",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "A"
+            },
+            {
+                "date": "2026-11-28",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "A"
+            },
+            {
+                "date": "2026-11-29",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "A"
+            },
+            {
+                "date": "2026-11-30",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "WO"
             }
         ]
     },
@@ -1632,10 +2332,10 @@
         "pin_hash": "355788cc707292b8ebb9716df02c7c146a36bf4eede157211ed5400206357c94",
         "present": "6.5",
         "hl": "0",
-        "wo": "3",
-        "absent": "10.5",
+        "wo": "5",
+        "absent": "18.5",
         "leave": "0",
-        "paiddays": "9.5",
+        "paiddays": "11.5",
         "records": [
             {
                 "date": "2026-11-01",
@@ -1736,6 +2436,56 @@
                 "date": "2026-11-20",
                 "time": "Arr: --:--  |  Dept: --:--",
                 "status": "A"
+            },
+            {
+                "date": "2026-11-21",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "A"
+            },
+            {
+                "date": "2026-11-22",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "A"
+            },
+            {
+                "date": "2026-11-23",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "WO"
+            },
+            {
+                "date": "2026-11-24",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "A"
+            },
+            {
+                "date": "2026-11-25",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "A"
+            },
+            {
+                "date": "2026-11-26",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "A"
+            },
+            {
+                "date": "2026-11-27",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "A"
+            },
+            {
+                "date": "2026-11-28",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "A"
+            },
+            {
+                "date": "2026-11-29",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "A"
+            },
+            {
+                "date": "2026-11-30",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "WO"
             }
         ]
     },
@@ -1746,12 +2496,12 @@
         "month_year": "2026-11",
         "month_label": "November 2026",
         "pin_hash": "f6593f510d91bc18bc7833f6bed81082e681c5cae834e46f7510494a902640a4",
-        "present": "15",
+        "present": "20.5",
         "hl": "0",
-        "wo": "3",
-        "absent": "2",
+        "wo": "5",
+        "absent": "4.5",
         "leave": "0",
-        "paiddays": "18",
+        "paiddays": "25.5",
         "records": [
             {
                 "date": "2026-11-01",
@@ -1852,6 +2602,56 @@
                 "date": "2026-11-20",
                 "time": "Arr: 11:49  |  Dept: 16:49",
                 "status": "P"
+            },
+            {
+                "date": "2026-11-21",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "A"
+            },
+            {
+                "date": "2026-11-22",
+                "time": "Arr: 11:45  |  Dept: 19:59",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-23",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "WO"
+            },
+            {
+                "date": "2026-11-24",
+                "time": "Arr: 12:22  |  Dept: 20:14",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-25",
+                "time": "Arr: 11:53  |  Dept: 20:02",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-26",
+                "time": "Arr: 13:27  |  Dept: 20:04",
+                "status": "P/2"
+            },
+            {
+                "date": "2026-11-27",
+                "time": "Arr: 12:00  |  Dept: 20:02",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-28",
+                "time": "Arr: 12:24  |  Dept: 18:06",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-29",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "A"
+            },
+            {
+                "date": "2026-11-30",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "WO"
             }
         ]
     },
@@ -1864,10 +2664,10 @@
         "pin_hash": "d60df25795f29cb64c18dbfa0f1e2c29334d6ec65b23d974f5a98a2942f7f5dd",
         "present": "6.5",
         "hl": "0",
-        "wo": "3",
-        "absent": "10.5",
+        "wo": "5",
+        "absent": "18.5",
         "leave": "0",
-        "paiddays": "9.5",
+        "paiddays": "11.5",
         "records": [
             {
                 "date": "2026-11-01",
@@ -1968,6 +2768,56 @@
                 "date": "2026-11-20",
                 "time": "Arr: --:--  |  Dept: --:--",
                 "status": "A"
+            },
+            {
+                "date": "2026-11-21",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "A"
+            },
+            {
+                "date": "2026-11-22",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "A"
+            },
+            {
+                "date": "2026-11-23",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "WO"
+            },
+            {
+                "date": "2026-11-24",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "A"
+            },
+            {
+                "date": "2026-11-25",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "A"
+            },
+            {
+                "date": "2026-11-26",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "A"
+            },
+            {
+                "date": "2026-11-27",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "A"
+            },
+            {
+                "date": "2026-11-28",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "A"
+            },
+            {
+                "date": "2026-11-29",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "A"
+            },
+            {
+                "date": "2026-11-30",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "WO"
             }
         ]
     },
@@ -1978,12 +2828,12 @@
         "month_year": "2026-11",
         "month_label": "November 2026",
         "pin_hash": "f739b61c0c2b812be5129dd71ef64fe2994f8bdeda1ef63e9b33664fa99688fa",
-        "present": "9",
+        "present": "15",
         "hl": "0",
-        "wo": "3",
-        "absent": "8",
+        "wo": "5",
+        "absent": "10",
         "leave": "0",
-        "paiddays": "12",
+        "paiddays": "20",
         "records": [
             {
                 "date": "2026-11-01",
@@ -2084,6 +2934,56 @@
                 "date": "2026-11-20",
                 "time": "Arr: --:--  |  Dept: --:--",
                 "status": "A"
+            },
+            {
+                "date": "2026-11-21",
+                "time": "Arr: 13:40  |  Dept: 20:31",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-22",
+                "time": "Arr: 12:24  |  Dept: 20:28",
+                "status": "P/2"
+            },
+            {
+                "date": "2026-11-23",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "WO"
+            },
+            {
+                "date": "2026-11-24",
+                "time": "Arr: 12:00  |  Dept: --:--",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-25",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "A"
+            },
+            {
+                "date": "2026-11-26",
+                "time": "Arr: 12:45  |  Dept: --:--",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-27",
+                "time": "Arr: 12:18  |  Dept: --:--",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-28",
+                "time": "Arr: 13:27  |  Dept: --:--",
+                "status": "P/2"
+            },
+            {
+                "date": "2026-11-29",
+                "time": "Arr: 12:19  |  Dept: --:--",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-30",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "WO"
             }
         ]
     },
@@ -2096,10 +2996,10 @@
         "pin_hash": "55d42eb6aa502299bebe60eb51ba00922dca69848a9feba7d52e44d52bf8854e",
         "present": "0",
         "hl": "0",
-        "wo": "3",
-        "absent": "17",
+        "wo": "5",
+        "absent": "25",
         "leave": "0",
-        "paiddays": "3",
+        "paiddays": "5",
         "records": [
             {
                 "date": "2026-11-01",
@@ -2200,6 +3100,56 @@
                 "date": "2026-11-20",
                 "time": "Arr: --:--  |  Dept: --:--",
                 "status": "A"
+            },
+            {
+                "date": "2026-11-21",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "A"
+            },
+            {
+                "date": "2026-11-22",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "A"
+            },
+            {
+                "date": "2026-11-23",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "WO"
+            },
+            {
+                "date": "2026-11-24",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "A"
+            },
+            {
+                "date": "2026-11-25",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "A"
+            },
+            {
+                "date": "2026-11-26",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "A"
+            },
+            {
+                "date": "2026-11-27",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "A"
+            },
+            {
+                "date": "2026-11-28",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "A"
+            },
+            {
+                "date": "2026-11-29",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "A"
+            },
+            {
+                "date": "2026-11-30",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "WO"
             }
         ]
     },
@@ -2210,12 +3160,12 @@
         "month_year": "2026-11",
         "month_label": "November 2026",
         "pin_hash": "1c695616f45f7849a5e4abf11d8dd68067ab8d9b4bfc98a18d7ff36c7f4cb918",
-        "present": "14",
+        "present": "18.5",
         "hl": "0",
-        "wo": "3",
-        "absent": "3",
+        "wo": "5",
+        "absent": "6.5",
         "leave": "0",
-        "paiddays": "17",
+        "paiddays": "23.5",
         "records": [
             {
                 "date": "2026-11-01",
@@ -2316,6 +3266,56 @@
                 "date": "2026-11-20",
                 "time": "Arr: --:--  |  Dept: --:--",
                 "status": "A"
+            },
+            {
+                "date": "2026-11-21",
+                "time": "Arr: 12:09  |  Dept: --:--",
+                "status": "P/2"
+            },
+            {
+                "date": "2026-11-22",
+                "time": "Arr: 12:00  |  Dept: --:--",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-23",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "WO"
+            },
+            {
+                "date": "2026-11-24",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "A"
+            },
+            {
+                "date": "2026-11-25",
+                "time": "Arr: 11:59  |  Dept: --:--",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-26",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "A"
+            },
+            {
+                "date": "2026-11-27",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "A"
+            },
+            {
+                "date": "2026-11-28",
+                "time": "Arr: 12:02  |  Dept: --:--",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-29",
+                "time": "Arr: 11:54  |  Dept: 20:43",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-30",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "WO"
             }
         ]
     },
@@ -2326,12 +3326,12 @@
         "month_year": "2026-11",
         "month_label": "November 2026",
         "pin_hash": "7721afb03fd8100ea61baad6bdd3c84fc45e0fe5a45d632dbf0a1fb73281e1d4",
-        "present": "15",
+        "present": "24",
         "hl": "0",
-        "wo": "3",
-        "absent": "2",
+        "wo": "5",
+        "absent": "1",
         "leave": "0",
-        "paiddays": "18",
+        "paiddays": "29",
         "records": [
             {
                 "date": "2026-11-01",
@@ -2430,8 +3430,58 @@
             },
             {
                 "date": "2026-11-20",
+                "time": "Arr: 19:55  |  Dept: --:--",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-21",
+                "time": "Arr: 11:54  |  Dept: 19:46",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-22",
+                "time": "Arr: 11:32  |  Dept: 19:59",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-23",
                 "time": "Arr: --:--  |  Dept: --:--",
-                "status": "A"
+                "status": "WO"
+            },
+            {
+                "date": "2026-11-24",
+                "time": "Arr: 11:56  |  Dept: 19:56",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-25",
+                "time": "Arr: 12:02  |  Dept: 19:50",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-26",
+                "time": "Arr: 11:46  |  Dept: 20:19",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-27",
+                "time": "Arr: 11:54  |  Dept: 20:05",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-28",
+                "time": "Arr: 11:54  |  Dept: --:--",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-29",
+                "time": "Arr: 11:49  |  Dept: 19:57",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-30",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "WO"
             }
         ]
     },
@@ -2442,12 +3492,12 @@
         "month_year": "2026-11",
         "month_label": "November 2026",
         "pin_hash": "ca553f7f053ff673a93a3ad2c4d675ef7e7761af9c318762eb8a3d9dd6cbc040",
-        "present": "15",
+        "present": "21.5",
         "hl": "0",
-        "wo": "3",
-        "absent": "2",
+        "wo": "5",
+        "absent": "3.5",
         "leave": "0",
-        "paiddays": "18",
+        "paiddays": "26.5",
         "records": [
             {
                 "date": "2026-11-01",
@@ -2546,8 +3596,58 @@
             },
             {
                 "date": "2026-11-20",
-                "time": "Arr: 11:28  |  Dept: --:--",
+                "time": "Arr: 11:28  |  Dept: 20:15",
                 "status": "P"
+            },
+            {
+                "date": "2026-11-21",
+                "time": "Arr: 11:53  |  Dept: 20:17",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-22",
+                "time": "Arr: 11:31  |  Dept: 20:18",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-23",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "WO"
+            },
+            {
+                "date": "2026-11-24",
+                "time": "Arr: 11:56  |  Dept: 20:21",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-25",
+                "time": "Arr: 13:25  |  Dept: 20:21",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-26",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "A"
+            },
+            {
+                "date": "2026-11-27",
+                "time": "Arr: 12:08  |  Dept: 18:40",
+                "status": "P/2"
+            },
+            {
+                "date": "2026-11-28",
+                "time": "Arr: 11:58  |  Dept: 18:43",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-29",
+                "time": "Arr: 11:45  |  Dept: 18:26",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-30",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "WO"
             }
         ]
     },
@@ -2558,12 +3658,12 @@
         "month_year": "2026-11",
         "month_label": "November 2026",
         "pin_hash": "9acbbc71bf6c347be811a6b9c83e1bb8f841e8fab50ff292ff5b410e2cd0dbaf",
-        "present": "13",
+        "present": "21",
         "hl": "0",
-        "wo": "3",
+        "wo": "5",
         "absent": "4",
         "leave": "0",
-        "paiddays": "16",
+        "paiddays": "26",
         "records": [
             {
                 "date": "2026-11-01",
@@ -2664,6 +3764,56 @@
                 "date": "2026-11-20",
                 "time": "Arr: --:--  |  Dept: --:--",
                 "status": "A"
+            },
+            {
+                "date": "2026-11-21",
+                "time": "Arr: 11:53  |  Dept: 20:07",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-22",
+                "time": "Arr: 11:28  |  Dept: 20:12",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-23",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "WO"
+            },
+            {
+                "date": "2026-11-24",
+                "time": "Arr: 11:55  |  Dept: 20:35",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-25",
+                "time": "Arr: 11:50  |  Dept: 20:18",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-26",
+                "time": "Arr: 11:45  |  Dept: 21:24",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-27",
+                "time": "Arr: 11:53  |  Dept: 20:15",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-28",
+                "time": "Arr: 11:47  |  Dept: 20:14",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-29",
+                "time": "Arr: 11:44  |  Dept: 20:04",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-30",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "WO"
             }
         ]
     },
@@ -2674,12 +3824,12 @@
         "month_year": "2026-11",
         "month_label": "November 2026",
         "pin_hash": "0b7b1fbfc4f54c4c82d9afea0368264757a46c197da60aaced3585145b47cbbf",
-        "present": "17",
+        "present": "22",
         "hl": "0",
-        "wo": "3",
-        "absent": "0",
+        "wo": "5",
+        "absent": "3",
         "leave": "0",
-        "paiddays": "20",
+        "paiddays": "27",
         "records": [
             {
                 "date": "2026-11-01",
@@ -2778,8 +3928,58 @@
             },
             {
                 "date": "2026-11-20",
-                "time": "Arr: 11:52  |  Dept: --:--",
+                "time": "Arr: 11:52  |  Dept: 20:06",
                 "status": "P"
+            },
+            {
+                "date": "2026-11-21",
+                "time": "Arr: 11:54  |  Dept: --:--",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-22",
+                "time": "Arr: 11:40  |  Dept: 18:40",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-23",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "WO"
+            },
+            {
+                "date": "2026-11-24",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "A"
+            },
+            {
+                "date": "2026-11-25",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "A"
+            },
+            {
+                "date": "2026-11-26",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "A"
+            },
+            {
+                "date": "2026-11-27",
+                "time": "Arr: 13:18  |  Dept: 20:26",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-28",
+                "time": "Arr: 11:46  |  Dept: 21:35",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-29",
+                "time": "Arr: 11:44  |  Dept: 20:21",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-30",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "WO"
             }
         ]
     },
@@ -2790,12 +3990,12 @@
         "month_year": "2026-11",
         "month_label": "November 2026",
         "pin_hash": "9e041492353c46485e689ddf2f6071f344983539397e850e6b651cfd9018ea46",
-        "present": "15",
+        "present": "22",
         "hl": "0",
-        "wo": "3",
-        "absent": "2",
+        "wo": "5",
+        "absent": "3",
         "leave": "0",
-        "paiddays": "18",
+        "paiddays": "27",
         "records": [
             {
                 "date": "2026-11-01",
@@ -2894,8 +4094,58 @@
             },
             {
                 "date": "2026-11-20",
-                "time": "Arr: 11:24  |  Dept: --:--",
+                "time": "Arr: 11:24  |  Dept: 20:13",
                 "status": "P"
+            },
+            {
+                "date": "2026-11-21",
+                "time": "Arr: 11:54  |  Dept: 20:22",
+                "status": "P/2"
+            },
+            {
+                "date": "2026-11-22",
+                "time": "Arr: 11:55  |  Dept: 20:15",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-23",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "WO"
+            },
+            {
+                "date": "2026-11-24",
+                "time": "Arr: 12:34  |  Dept: 20:35",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-25",
+                "time": "Arr: 12:28  |  Dept: 20:18",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-26",
+                "time": "Arr: 11:59  |  Dept: 20:54",
+                "status": "P/2"
+            },
+            {
+                "date": "2026-11-27",
+                "time": "Arr: 12:11  |  Dept: 20:31",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-28",
+                "time": "Arr: 12:21  |  Dept: 20:32",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-29",
+                "time": "Arr: 12:04  |  Dept: 20:23",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-30",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "WO"
             }
         ]
     },
@@ -2906,12 +4156,12 @@
         "month_year": "2026-11",
         "month_label": "November 2026",
         "pin_hash": "8231454c52ce595cac051b8a8d130b66c3f59ed47d384889fda490f119ba7566",
-        "present": "16.5",
+        "present": "23",
         "hl": "0",
-        "wo": "3",
-        "absent": "0.5",
+        "wo": "5",
+        "absent": "2",
         "leave": "0",
-        "paiddays": "19.5",
+        "paiddays": "28",
         "records": [
             {
                 "date": "2026-11-01",
@@ -3010,8 +4260,58 @@
             },
             {
                 "date": "2026-11-20",
-                "time": "Arr: 11:30  |  Dept: --:--",
+                "time": "Arr: 11:30  |  Dept: 20:13",
                 "status": "P"
+            },
+            {
+                "date": "2026-11-21",
+                "time": "Arr: 11:54  |  Dept: 20:14",
+                "status": "P/2"
+            },
+            {
+                "date": "2026-11-22",
+                "time": "Arr: 11:27  |  Dept: 20:15",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-23",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "WO"
+            },
+            {
+                "date": "2026-11-24",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "A"
+            },
+            {
+                "date": "2026-11-25",
+                "time": "Arr: 11:50  |  Dept: 20:18",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-26",
+                "time": "Arr: 11:45  |  Dept: 20:54",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-27",
+                "time": "Arr: 11:53  |  Dept: 20:27",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-28",
+                "time": "Arr: 11:46  |  Dept: 20:32",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-29",
+                "time": "Arr: 11:44  |  Dept: 20:23",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-30",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "WO"
             }
         ]
     },
@@ -3024,10 +4324,10 @@
         "pin_hash": "060c4eb79ef3f8ea8772353db125dd7226715652c86d2c6042940d3569f89282",
         "present": "7",
         "hl": "0",
-        "wo": "3",
-        "absent": "10",
+        "wo": "5",
+        "absent": "18",
         "leave": "0",
-        "paiddays": "10",
+        "paiddays": "12",
         "records": [
             {
                 "date": "2026-11-01",
@@ -3128,6 +4428,56 @@
                 "date": "2026-11-20",
                 "time": "Arr: --:--  |  Dept: --:--",
                 "status": "A"
+            },
+            {
+                "date": "2026-11-21",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "A"
+            },
+            {
+                "date": "2026-11-22",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "A"
+            },
+            {
+                "date": "2026-11-23",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "WO"
+            },
+            {
+                "date": "2026-11-24",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "A"
+            },
+            {
+                "date": "2026-11-25",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "A"
+            },
+            {
+                "date": "2026-11-26",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "A"
+            },
+            {
+                "date": "2026-11-27",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "A"
+            },
+            {
+                "date": "2026-11-28",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "A"
+            },
+            {
+                "date": "2026-11-29",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "A"
+            },
+            {
+                "date": "2026-11-30",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "WO"
             }
         ]
     },
@@ -3138,12 +4488,12 @@
         "month_year": "2026-11",
         "month_label": "November 2026",
         "pin_hash": "710ad8aab4c685d48e8f8197127cc5f9be5847e62b066489c8f52cc184c740da",
-        "present": "9.5",
+        "present": "18",
         "hl": "0",
-        "wo": "3",
-        "absent": "7.5",
+        "wo": "5",
+        "absent": "7",
         "leave": "0",
-        "paiddays": "12.5",
+        "paiddays": "23",
         "records": [
             {
                 "date": "2026-11-01",
@@ -3242,8 +4592,58 @@
             },
             {
                 "date": "2026-11-20",
+                "time": "Arr: 20:01  |  Dept: --:--",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-21",
+                "time": "Arr: 12:20  |  Dept: 19:27",
+                "status": "P/2"
+            },
+            {
+                "date": "2026-11-22",
+                "time": "Arr: 11:51  |  Dept: 19:55",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-23",
                 "time": "Arr: --:--  |  Dept: --:--",
-                "status": "A"
+                "status": "WO"
+            },
+            {
+                "date": "2026-11-24",
+                "time": "Arr: 12:11  |  Dept: 19:57",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-25",
+                "time": "Arr: 12:08  |  Dept: 19:59",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-26",
+                "time": "Arr: 12:12  |  Dept: 19:53",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-27",
+                "time": "Arr: 12:20  |  Dept: 20:01",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-28",
+                "time": "Arr: 12:24  |  Dept: 19:49",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-29",
+                "time": "Arr: 11:59  |  Dept: 20:11",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-30",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "WO"
             }
         ]
     },
@@ -3254,12 +4654,12 @@
         "month_year": "2026-11",
         "month_label": "November 2026",
         "pin_hash": "3823106b6729bbfc04c62464308a43e6061ee590a17d55059250adba601bc193",
-        "present": "6.5",
+        "present": "13.5",
         "hl": "0",
-        "wo": "3",
-        "absent": "10.5",
+        "wo": "5",
+        "absent": "11.5",
         "leave": "0",
-        "paiddays": "9.5",
+        "paiddays": "18.5",
         "records": [
             {
                 "date": "2026-11-01",
@@ -3360,6 +4760,56 @@
                 "date": "2026-11-20",
                 "time": "Arr: --:--  |  Dept: --:--",
                 "status": "A"
+            },
+            {
+                "date": "2026-11-21",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "A"
+            },
+            {
+                "date": "2026-11-22",
+                "time": "Arr: 11:50  |  Dept: 19:58",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-23",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "WO"
+            },
+            {
+                "date": "2026-11-24",
+                "time": "Arr: 12:00  |  Dept: 19:57",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-25",
+                "time": "Arr: 12:02  |  Dept: 19:46",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-26",
+                "time": "Arr: 12:05  |  Dept: 19:53",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-27",
+                "time": "Arr: 12:09  |  Dept: 20:01",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-28",
+                "time": "Arr: 12:00  |  Dept: 19:49",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-29",
+                "time": "Arr: 11:54  |  Dept: 19:57",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-30",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "WO"
             }
         ]
     },
@@ -3370,12 +4820,12 @@
         "month_year": "2026-11",
         "month_label": "November 2026",
         "pin_hash": "32c13e686e1476d394d36aba6b421eb78c9fd9c0fd32ffc645ad804d8a18076f",
-        "present": "13",
+        "present": "20",
         "hl": "0",
-        "wo": "3",
-        "absent": "4",
+        "wo": "5",
+        "absent": "5",
         "leave": "0",
-        "paiddays": "16",
+        "paiddays": "25",
         "records": [
             {
                 "date": "2026-11-01",
@@ -3474,8 +4924,58 @@
             },
             {
                 "date": "2026-11-20",
-                "time": "Arr: 11:33  |  Dept: --:--",
+                "time": "Arr: 11:33  |  Dept: 20:23",
                 "status": "P"
+            },
+            {
+                "date": "2026-11-21",
+                "time": "Arr: 11:53  |  Dept: 20:42",
+                "status": "P/2"
+            },
+            {
+                "date": "2026-11-22",
+                "time": "Arr: 11:33  |  Dept: 20:41",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-23",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "WO"
+            },
+            {
+                "date": "2026-11-24",
+                "time": "Arr: 11:55  |  Dept: 20:34",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-25",
+                "time": "Arr: 11:50  |  Dept: 20:19",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-26",
+                "time": "Arr: 11:45  |  Dept: 21:00",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-27",
+                "time": "Arr: 11:53  |  Dept: 20:40",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-28",
+                "time": "Arr: 11:45  |  Dept: 21:18",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-29",
+                "time": "Arr: 11:46  |  Dept: 20:38",
+                "status": "P/2"
+            },
+            {
+                "date": "2026-11-30",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "WO"
             }
         ]
     },
@@ -3486,12 +4986,12 @@
         "month_year": "2026-11",
         "month_label": "November 2026",
         "pin_hash": "b1263bc2cb9bb6bcd98abefaf801a4427734d5eccb1fe1400b52d382e27729ad",
-        "present": "15.5",
+        "present": "22.5",
         "hl": "0",
-        "wo": "3",
-        "absent": "1.5",
+        "wo": "5",
+        "absent": "2.5",
         "leave": "0",
-        "paiddays": "18.5",
+        "paiddays": "27.5",
         "records": [
             {
                 "date": "2026-11-01",
@@ -3590,8 +5090,58 @@
             },
             {
                 "date": "2026-11-20",
-                "time": "Arr: 11:24  |  Dept: --:--",
+                "time": "Arr: 11:24  |  Dept: 19:48",
                 "status": "P"
+            },
+            {
+                "date": "2026-11-21",
+                "time": "Arr: 11:53  |  Dept: 19:33",
+                "status": "P/2"
+            },
+            {
+                "date": "2026-11-22",
+                "time": "Arr: 11:26  |  Dept: 19:51",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-23",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "WO"
+            },
+            {
+                "date": "2026-11-24",
+                "time": "Arr: 11:55  |  Dept: 19:51",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-25",
+                "time": "Arr: 11:50  |  Dept: 19:57",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-26",
+                "time": "Arr: 11:45  |  Dept: 20:48",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-27",
+                "time": "Arr: 11:53  |  Dept: 19:47",
+                "status": "P/2"
+            },
+            {
+                "date": "2026-11-28",
+                "time": "Arr: 11:46  |  Dept: 18:59",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-29",
+                "time": "Arr: 11:44  |  Dept: 20:14",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-30",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "WO"
             }
         ]
     },
@@ -3602,12 +5152,12 @@
         "month_year": "2026-11",
         "month_label": "November 2026",
         "pin_hash": "3301bbf8e662f909f474d428072d6a309960c2f6db12788301873d6edcc91141",
-        "present": "16.5",
+        "present": "24",
         "hl": "0",
-        "wo": "3",
-        "absent": "0.5",
+        "wo": "5",
+        "absent": "1",
         "leave": "0",
-        "paiddays": "19.5",
+        "paiddays": "29",
         "records": [
             {
                 "date": "2026-11-01",
@@ -3708,6 +5258,56 @@
                 "date": "2026-11-20",
                 "time": "Arr: 11:24  |  Dept: --:--",
                 "status": "P"
+            },
+            {
+                "date": "2026-11-21",
+                "time": "Arr: 11:54  |  Dept: --:--",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-22",
+                "time": "Arr: 11:26  |  Dept: --:--",
+                "status": "P"
+            },
+            {
+                "date": "2026-11-23",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "WO"
+            },
+            {
+                "date": "2026-11-24",
+                "time": "Arr: 11:55  |  Dept: --:--",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-25",
+                "time": "Arr: 11:50  |  Dept: 20:28",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-26",
+                "time": "Arr: 11:46  |  Dept: --:--",
+                "status": "P/2"
+            },
+            {
+                "date": "2026-11-27",
+                "time": "Arr: 11:53  |  Dept: --:--",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-28",
+                "time": "Arr: 11:46  |  Dept: 20:39",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-29",
+                "time": "Arr: 11:48  |  Dept: --:--",
+                "status": "P-LT"
+            },
+            {
+                "date": "2026-11-30",
+                "time": "Arr: --:--  |  Dept: --:--",
+                "status": "WO"
             }
         ]
     },
